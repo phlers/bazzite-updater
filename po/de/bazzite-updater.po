@@ -726,3 +726,68 @@ msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 überlagertes Paket"
 msgstr[1] "%1 überlagerte Pakete"
+
+# Strings used by version 1.4.2
+msgid "Bazzite Updater"
+msgstr "Bazzite Updater"
+
+msgctxt "@title:window"
+msgid "Bazzite Updater"
+msgstr "Bazzite Updater"
+
+msgid "Updating and rebasing utility for Bazzite"
+msgstr "Programm für Aktualisierungen und Rebases von Bazzite"
+
+msgid "If steam is open, you must restart it before Bazzite Updater will appear in your library."
+msgstr "Falls Steam geöffnet ist, müssen Sie es neu starten, damit Bazzite Updater in Ihrer Bibliothek erscheint."
+
+msgid "loading..."
+msgstr "wird geladen …"
+
+msgid "Image"
+msgstr "Abbild"
+
+msgid "Vendor"
+msgstr "Anbieter"
+
+msgid "Ref"
+msgstr "Referenz"
+
+msgid "Tag"
+msgstr "Tag"
+
+msgid "Branch"
+msgstr "Zweig"
+
+msgid "Base Name"
+msgstr "Basisname"
+
+msgid "Fedora Version"
+msgstr "Fedora-Version"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Version (Pretty)"
+msgstr "Version (lesbar)"
+
+msgid "Release Date"
+msgstr "Veröffentlichungsdatum"
+
+msgid "About Bazzite Updater"
+msgstr "Über Bazzite Updater"
+
+msgid "Certain features, such as managing layered packages and rebasing, require your password and are only available in desktop mode. Please open Bazzite Updater in desktop mode to access these features."
+msgstr "Einige Funktionen, etwa das Verwalten überlagerter Pakete und der Rebase, erfordern Ihr Passwort und sind nur im Desktop-Modus verfügbar. Öffnen Sie Bazzite Updater im Desktop-Modus, um diese Funktionen zu nutzen."
+
+msgid "Add Bazzite Updater to your Steam library"
+msgstr "Bazzite Updater zur Steam-Bibliothek hinzufügen"
+
+msgid "You will need to restart Steam if it is running for Bazzite Updater to appear in your library."
+msgstr "Falls Steam läuft, müssen Sie es neu starten, damit Bazzite Updater in Ihrer Bibliothek erscheint."
+
+msgid "Adding Bazzite Updater to Steam Failed."
+msgstr "Bazzite Updater konnte nicht zu Steam hinzugefügt werden."
+
+msgid "Adding Bazzite Updater to Steam Succeeded!"
+msgstr "Bazzite Updater wurde zu Steam hinzugefügt!"
